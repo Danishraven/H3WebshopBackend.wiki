@@ -6,3 +6,4 @@ Vi fik aldrig en formel liste over krav til opgaven fra vores underviser, men hv
 * Man skal have mindst en unit test i sin opgave.
 * Til examen skal man forsvare de design valg man har taget.
 * Hjemmesiden skal skrives enten i blazor eller angular.
+* Man må arbejde i grupper på op til 3 mand
