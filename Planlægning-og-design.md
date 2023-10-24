@@ -11,5 +11,10 @@ Jeg valgte at arbejde i blazor da backenden skulle skrives i C# og dermed så sl
 
 Jeg valgte at lave en webshop da der er ret klare rammer for hvad sådan en skal indeholde som minimum, men der er stadig plads til ekstra ting hvis man ny skulle finde noget overskydende tid.
 
-###
+### Database Design
 
+Jeg kom frem til at jeg havde brug for 4 databaser; en til at holde alle mine leverandører, en til at indeholde alle de ting man kan købe, en til at holde kunde informationer og en til at holde alle de køb som er blevet lavet
+
+### Er der brug for et service lag?
+
+Jeg valgte at bruge et service lag. Dels for at vise at jeg vidste hvad man skal bruge det til, og dels fordi jeg faktisk havde noget databehandling i form af at jeg gerne ville kunne sende en samlet ordre, bestående af flere varer, ind gennem mit API men min ordre tabel kan kun indeholde en vare pr. række.
