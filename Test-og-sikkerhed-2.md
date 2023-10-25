@@ -1,3 +1,9 @@
+# Test
+## Test af kode
+### Unit tests
+
+Unit tests bliver brugt til at teste enkelte metoder. Man angiver hvilken data man putter ind i metoden og hvad man regner med at få retur og så tester man om det man får retur er det man forventede at få. Man gør dette da der ofte er metoder som sjældent bliver brugt fordi de f.eks håndtere en edge case, eller hvis de kun bliver aktiveret hvis der mangler en server. I disse tilfælde kan en unit test være nyttige da man kan tvinge metoden til at blive brugt og dermed teste om metoden faktisk gør som den skal. Man kan også teste flere sammen hvis nu man bruge en metode ved navn metode2 til at hente data lagret i en database af metode ved navn metode1. Så kan man starte med at køre metode1 med noget data og så bruge metode2 til at hente dataen ud igen og sammenligne med den data man satte ind med metode1
+
 # Sikkerhed
 ## Password sikkerhed
 ### Hashing
