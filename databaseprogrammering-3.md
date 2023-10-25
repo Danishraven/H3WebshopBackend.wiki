@@ -1,2 +1,3 @@
 # Teknologier
 ## Entity framework
+Entity framework bliver brugt så .NET baseret programmer kan kommunikere med en database uden at man skal til at sætte alle de forskellige kommandoer op selv. Entity framework lader også udvikleren sætte databaser med tabeller osv. op ud fra .NET klasser inklusiv ting som f.eks. foreign keys, primary keys, not null kolonner og alle de andre ting man kunne tænke sig. Ud over alle disse ting så sikre entity framework også imod sql injections og flere andre svagheder.
