@@ -1,1 +1,5 @@
 # Statiske sider
+En statisk side er defineret ved at siden er hard codet og derfor ikke ændre sig dynamisk, dvs. hvis den ændre sig f.eks. ved at klikke på knapper så sker det ved på predefinered måder. Et typisk eksempel på en statisk side vil være [WinRaRs download side](https://www.win-rar.com/download.html?&L=0) hvor alt er alle links peger på bestemte filer, og filtrene er predefineret. Man vil typisk ikke have en database tilknyttet da statiske sider ofte bliver brugt til at downloade filer.
+
+# Dynamiske sider
+En dynamisk side er defineret ved at siden reagere dynamisk til hvad brugeren gør, inklusive at bruge HTML templates til at holde data fra en database på dynamiske måder som f.eks. at vise alle de ting som er i en indkøbskurv der dynamisk bliver opdateret ved at brugeren trykker på ting på en indkøbsside. 
